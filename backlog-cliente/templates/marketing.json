@@ -1,0 +1,376 @@
+{
+  "agencia": {
+    "nome": "VISKOO"
+  },
+  "cliente": {
+    "tipo": "marketing",
+    "cor": "FF7A1A",
+    "funil": {
+      "alcance": "10.000",
+      "leads": "700",
+      "qualificados": "20"
+    }
+  },
+  "metodologia": [
+    "influenciador_vs_empresa",
+    "ecossistema_3_fases",
+    "funil_oferta_direta",
+    "video_15s",
+    "aquisicao_ativa",
+    "gatilhos_mentais",
+    "organismo_vivo"
+  ],
+  "escopo": [
+    {
+      "entrega": "Narrativa e Big Idea da marca",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Estruturação da oferta",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Otimização do perfil (vitrine)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Landing page de oferta direta",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Criativos de tráfego (vídeo 15s, estáticos, carrosséis)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Gestão de tráfego pago (Meta / Google)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Rotina de conteúdo semanal (nutrição)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Processo comercial: SDR, closer e follow-up",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Dashboard de métricas e feedback semanal",
+      "status": "a_fazer"
+    }
+  ],
+  "acessos": [
+    {
+      "plataforma": "Meta Business (Facebook/Instagram)",
+      "status": "pendente",
+      "obs": "Adicionar a agência como parceira"
+    },
+    {
+      "plataforma": "Google Ads",
+      "status": "pendente",
+      "obs": "Delegar função administrativa"
+    },
+    {
+      "plataforma": "Google Analytics / Tag Manager",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Site / CMS",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Domínio e DNS",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "WhatsApp Business",
+      "status": "pendente"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Onboarding",
+      "subtitulo": "Alinhamento, acessos e grupo do projeto",
+      "itens": [
+        {
+          "tipo": "reuniao",
+          "titulo": "Reunião de alinhamento (kickoff)",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "descricao": "Entender o negócio, a oferta principal, o cliente ideal e as metas do período.",
+          "itens": [
+            "Qual problema o cliente resolve e para quem",
+            "Ticket médio e margem",
+            "Meta de vendas / leads por mês",
+            "Objeções mais comuns no comercial"
+          ],
+          "icone_busca": "meeting|handshake"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Grupo do projeto no WhatsApp",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "icone_busca": "whatsapp|group",
+          "notas": "Criar o grupo do projeto no WhatsApp com os envolvidos"
+        },
+        {
+          "tipo": "link",
+          "titulo": "Acessos delegados à agência",
+          "status": "aguardando",
+          "responsavel": "Cliente",
+          "descricao": "Passo a passo para o cliente liberar os acessos sem compartilhar senhas.",
+          "link": [
+            "https://viskoo.com.br/facebook-e-meta-ads-delegando-funcao-administrativa/",
+            "https://viskoo.com.br/delegando-funcao-administrativa-do-google-ads-para-a-viskoo/",
+            "https://viskoo.com.br/linkedin-delegando-funcao-administrativa/"
+          ],
+          "icone_busca": "key|lock",
+          "notas": "Delegar acessos administrativos à agência"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Pixel + Google Analytics",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "icone_busca": "google analytics|analytics",
+          "notas": "Instalar pixel e código de monitoramento (Meta + Google Analytics)"
+        }
+      ],
+      "icone_busca": "rocket|handshake"
+    },
+    {
+      "titulo": "Fase 1 · Narrativa, Big Idea e Oferta",
+      "itens": [
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 1 · O filtro de entrada",
+          "status": "a_fazer",
+          "blocos": [
+            {
+              "rotulo": "Para quem é",
+              "texto": "Para quem a solução é, e quem ela afasta de propósito (quem só busca preço)."
+            },
+            {
+              "rotulo": "Posicionamento",
+              "texto": "Com quem falamos e qual crença eles já têm."
+            },
+            {
+              "rotulo": "Repulsão",
+              "texto": "A frase que afasta o cliente errado."
+            }
+          ],
+          "icone_busca": "filter|funnel"
+        },
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 2 · A ineficiência do “jeito velho”",
+          "status": "a_fazer",
+          "blocos": [
+            {
+              "rotulo": "O problema",
+              "texto": "A falha lógica das soluções que o mercado oferece hoje."
+            },
+            {
+              "rotulo": "Inimigo comum",
+              "texto": "O concorrente/método obsoleto que o cliente já conhece."
+            },
+            {
+              "rotulo": "Tensão",
+              "texto": "O custo de continuar como está."
+            }
+          ],
+          "icone_busca": "warning|broken"
+        },
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 3 · O mecanismo único",
+          "status": "a_fazer",
+          "blocos": [
+            {
+              "rotulo": "Nova oportunidade",
+              "texto": "O método/produto como a única saída lógica."
+            },
+            {
+              "rotulo": "Lógica",
+              "texto": "Por que funciona: experiência, processo, tecnologia."
+            },
+            {
+              "rotulo": "Prova de valor",
+              "texto": "A evidência concreta que sustenta a promessa."
+            }
+          ],
+          "icone_busca": "gear|settings"
+        },
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 4 · A oferta irresistível",
+          "status": "a_fazer",
+          "blocos": [
+            {
+              "rotulo": "Entrega de valor",
+              "texto": "Tudo o que está incluso (produto, serviço, garantia, pós-venda)."
+            },
+            {
+              "rotulo": "Inevitabilidade",
+              "texto": "Por que recusar é irracional: o investimento se paga."
+            },
+            {
+              "rotulo": "Chamada",
+              "texto": "CTA seletivo: não aceitamos todos, aplique para uma análise."
+            }
+          ],
+          "icone_busca": "gift|trophy"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Feed alinhado à narrativa",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "itens": [
+            "Bio com promessa clara + link",
+            "Destaques: prova social, como funciona, oferta",
+            "Posts fixados alinhados à narrativa"
+          ],
+          "icone_busca": "instagram|smartphone",
+          "notas": "Ajustar o feed com a narrativa e arquivar posts"
+        }
+      ],
+      "icone_busca": "light bulb|idea"
+    },
+    {
+      "titulo": "Fase 2 · Aquisição ativa",
+      "itens": [
+        {
+          "tipo": "roteiro",
+          "titulo": "Roteiro de anúncio · vídeo 15s #1",
+          "status": "a_fazer",
+          "cenas": [
+            {
+              "tempo": "0–3s",
+              "etapa": "Hook",
+              "texto": "Pergunta ou afirmação que para a rolagem."
+            },
+            {
+              "tempo": "3–12s",
+              "etapa": "Transformação",
+              "texto": "O que muda na vida do cliente com a solução."
+            },
+            {
+              "tempo": "12–15s",
+              "etapa": "CTA",
+              "texto": "Clique no botão e fale com a gente no WhatsApp."
+            }
+          ],
+          "direcao": "Cena, locação e quem grava.",
+          "icone_busca": "clapperboard|video"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Landing page de oferta direta",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "itens": [
+            "Headline com a Big Idea",
+            "Blocos de objeção (organismo vivo)",
+            "Prova social",
+            "Botão para o WhatsApp com mensagem pronta"
+          ],
+          "icone_busca": "website|browser"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Grade de criativos do mês",
+          "status": "a_fazer",
+          "itens": [
+            "2 estáticos",
+            "2 carrosséis",
+            "2 reels",
+            "12 narrativas de feed",
+            "50 headlines (1 conteúdo por semana)"
+          ],
+          "icone_busca": "calendar|palette"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Campanhas no ar",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "icone_busca": "rocket|megaphone",
+          "notas": "Subir campanhas e acompanhar a fase de aprendizado"
+        }
+      ],
+      "icone_busca": "target|megaphone"
+    },
+    {
+      "titulo": "Fase 3 · Comercial",
+      "itens": [
+        {
+          "tipo": "tarefa",
+          "titulo": "Script do SDR",
+          "status": "a_fazer",
+          "itens": [
+            "Perguntas de qualificação",
+            "Mensagens segmentadas por interesse",
+            "Encaminhamento para o closer"
+          ],
+          "icone_busca": "chat|filter",
+          "notas": "Script do SDR (filtro de leads no WhatsApp)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Roteiro do closer",
+          "status": "a_fazer",
+          "icone_busca": "phone call|handshake",
+          "notas": "Roteiro de call de fechamento (closer)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Sistema de follow-up",
+          "status": "a_fazer",
+          "descricao": "Cadência de retorno para quem não fechou na primeira conversa.",
+          "icone_busca": "alarm clock|reminder"
+        }
+      ],
+      "icone_busca": "handshake|deal"
+    },
+    {
+      "titulo": "Métricas e otimização",
+      "itens": [
+        {
+          "tipo": "metricas",
+          "titulo": "Dashboard de métricas",
+          "status": "informacao",
+          "descricao": "Últimos 7 dias",
+          "kpis": [
+            {
+              "rotulo": "Alcance",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Cliques",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Conversas",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Custo por conversa",
+              "valor": "—"
+            }
+          ],
+          "icone_busca": "analytics|chart"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Feedback semanal do comercial",
+          "status": "a_fazer",
+          "responsavel": "Cliente",
+          "icone_busca": "feedback|chat",
+          "notas": "Feedback semanal do comercial (quantidade e qualidade dos leads)"
+        }
+      ],
+      "icone_busca": "analytics|chart"
+    }
+  ]
+}

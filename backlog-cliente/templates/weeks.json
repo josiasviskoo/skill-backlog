@@ -1,0 +1,241 @@
+{
+  "agencia": {
+    "nome": "VISKOO"
+  },
+  "cliente": {
+    "tipo": "weeks",
+    "cor": "C9A27E"
+  },
+  "metodologia": [
+    "funil_oferta_direta",
+    "aquisicao_ativa"
+  ],
+  "escopo": [
+    {
+      "entrega": "Definição de persona e jornada de compra",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Diagnóstico e formatação das mídias sociais",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "1 conteúdo por semana (Instagram, LinkedIn e Facebook)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Isca digital + popup/banner no site",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Landing page de captação",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "1 automação de nutrição (sequência de e-mails)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Campanhas de anúncio + remarketing",
+      "status": "a_fazer"
+    }
+  ],
+  "acessos": [
+    {
+      "plataforma": "Meta Business (Facebook/Instagram)",
+      "status": "pendente",
+      "obs": "Verificar 2 fatores e contato"
+    },
+    {
+      "plataforma": "LinkedIn",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Site / e-commerce",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "CRM / automação de e-mail",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Google Analytics",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "DNS",
+      "status": "pendente"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Semana 1",
+      "subtitulo": "Etapa de IS · implantação",
+      "itens": [
+        {
+          "tipo": "reuniao",
+          "titulo": "Pauta da semana",
+          "status": "informacao",
+          "itens": [
+            "Conectar as ferramentas",
+            "Adquirir controles principais das mídias sociais",
+            "Configurar DNS",
+            "Adquirir acesso ao site",
+            "Logo em vetor",
+            "Grupo de WhatsApp"
+          ],
+          "icone_busca": "clipboard|checklist"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Adicionar a agência no Meta Business",
+          "status": "aguardando",
+          "responsavel": "Cliente",
+          "icone_busca": "meta|facebook"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Pixel + Google Analytics",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "icone_busca": "google analytics|analytics",
+          "notas": "Código de monitoramento + Google Analytics"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Grupo do projeto",
+          "status": "a_fazer",
+          "icone_busca": "whatsapp|group",
+          "notas": "Criar o grupo do projeto e os envolvidos (stakeholders)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Logo em vetor",
+          "status": "aguardando",
+          "responsavel": "Cliente",
+          "icone_busca": "vector|pen tool",
+          "notas": "Receber logo em vetor e materiais de marca"
+        }
+      ],
+      "icone_busca": "calendar"
+    },
+    {
+      "titulo": "Semana 2",
+      "subtitulo": "Persona e jornada",
+      "itens": [
+        {
+          "tipo": "reuniao",
+          "titulo": "Pauta",
+          "status": "informacao",
+          "itens": [
+            "Definir o escopo",
+            "Cronograma das entregas",
+            "Criar o plano de ação",
+            "Definir a persona",
+            "Definir a jornada"
+          ],
+          "icone_busca": "clipboard|checklist"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Definição da persona",
+          "status": "a_fazer",
+          "link": "https://www.geradordepersonas.com.br/",
+          "icone_busca": "persona|person"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Jornada de compra (não é aleatória)",
+          "status": "a_fazer",
+          "link": "https://ferramentas.resultadosdigitais.com.br/ferramenta-jornada/",
+          "icone_busca": "route|map"
+        }
+      ],
+      "icone_busca": "calendar"
+    },
+    {
+      "titulo": "Semana 3",
+      "subtitulo": "Nível de atração",
+      "itens": [
+        {
+          "tipo": "tarefa",
+          "titulo": "Diagnóstico e formatação do perfil",
+          "status": "a_fazer",
+          "itens": [
+            "Texto da bio + link",
+            "Destaques",
+            "Posts fixados"
+          ],
+          "icone_busca": "instagram|profile"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Landing page de captação",
+          "status": "a_fazer",
+          "icone_busca": "website|browser"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Vídeos de captura e depoimento",
+          "status": "a_fazer",
+          "descricao": "Validar e selecionar os vídeos.",
+          "icone_busca": "video camera|video",
+          "notas": "Vídeo de captura (+ formulário) e vídeo de depoimento"
+        }
+      ],
+      "icone_busca": "calendar"
+    },
+    {
+      "titulo": "Semana 4",
+      "subtitulo": "Campanhas em aprendizado",
+      "itens": [
+        {
+          "tipo": "metricas",
+          "titulo": "Verba e conversão",
+          "status": "informacao",
+          "descricao": "Últimos 7 dias",
+          "kpis": [
+            {
+              "rotulo": "Impressões",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Alcance",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Cliques",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Leads",
+              "valor": "—"
+            }
+          ],
+          "icone_busca": "money|analytics",
+          "notas": "Distribuição e análise de verba e conversão"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Ajustes para a próxima reunião",
+          "status": "apresentar",
+          "icone_busca": "presentation|meeting",
+          "notas": "Analisar e levar à próxima reunião os itens a ajustar"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Aquecimento da base",
+          "status": "a_fazer",
+          "itens": [
+            "Lista de clientes",
+            "Lista de ex-clientes",
+            "Lista de inativos"
+          ],
+          "icone_busca": "envelope|mail",
+          "notas": "Disparo de aquecimento para a base (enquanto os anúncios aprendem)"
+        }
+      ],
+      "icone_busca": "calendar"
+    }
+  ]
+}

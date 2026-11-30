@@ -1,0 +1,9 @@
+{
+  "name": "backlog-cliente-scripts",
+  "private": true,
+  "description": "Gerador de apresentações de backlog (pptxgenjs)",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "pptxgenjs": "3.12.0"
+  }
+}

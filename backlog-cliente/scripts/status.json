@@ -1,0 +1,8 @@
+{
+  "informacao": { "rotulo": "Informação",     "cor": "8A8F98", "significado": "Registro, contexto ou decisão. Não exige ação." },
+  "a_fazer":    { "rotulo": "A fazer",        "cor": "2F6BFF", "significado": "Tarefa definida, ainda não iniciada." },
+  "aguardando": { "rotulo": "Aguardando",     "cor": "5EC8F2", "significado": "Depende do cliente ou de terceiros." },
+  "apresentar": { "rotulo": "Apresentar",     "cor": "F5C518", "significado": "Atenção: levar para a próxima reunião." },
+  "validar":    { "rotulo": "Feito: validar", "cor": "A06BFF", "significado": "Entregue pela agência, aguardando aprovação." },
+  "concluido":  { "rotulo": "Concluído",      "cor": "34C759", "significado": "Aprovado e finalizado." }
+}

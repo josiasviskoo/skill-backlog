@@ -1,0 +1,692 @@
+{
+  "agencia": {
+    "nome": "VISKOO"
+  },
+  "cliente": {
+    "tipo": "marketing",
+    "cor": "1FB6A6",
+    "funil": {
+      "alcance": "10.000",
+      "leads": "700",
+      "qualificados": "20"
+    },
+    "codigo": "C099",
+    "nome": "Clínica Sorriso Vivo",
+    "segmento": "Odontologia · implantes e lentes de contato dental",
+    "oferta": "Avaliação de implante com planejamento digital",
+    "responsavel": "Josias (Viskoo)",
+    "inicio": "2026-11-02",
+    "logo": "imagens/logo-cliente.png",
+    "logo_fundo": "FFFFFF"
+  },
+  "metodologia": [
+    "influenciador_vs_empresa",
+    "ecossistema_3_fases",
+    "funil_oferta_direta",
+    "video_15s",
+    "aquisicao_ativa",
+    "gatilhos_mentais",
+    "organismo_vivo"
+  ],
+  "escopo": [
+    {
+      "entrega": "Narrativa e Big Idea da marca",
+      "status": "validar"
+    },
+    {
+      "entrega": "Estruturação da oferta",
+      "status": "apresentar"
+    },
+    {
+      "entrega": "Otimização do perfil (vitrine)",
+      "status": "concluido"
+    },
+    {
+      "entrega": "Landing page de oferta direta",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Criativos de tráfego (vídeo 15s, estáticos, carrosséis)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Gestão de tráfego pago (Meta / Google)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Rotina de conteúdo semanal (nutrição)",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Processo comercial: SDR, closer e follow-up",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Dashboard de métricas e feedback semanal",
+      "status": "concluido"
+    }
+  ],
+  "acessos": [
+    {
+      "plataforma": "Meta Business (Facebook/Instagram)",
+      "status": "ok",
+      "obs": "Agência adicionada como parceira"
+    },
+    {
+      "plataforma": "Google Ads",
+      "status": "ok",
+      "obs": "Delegar função administrativa"
+    },
+    {
+      "plataforma": "Google Analytics / Tag Manager",
+      "status": "ok"
+    },
+    {
+      "plataforma": "Site / CMS",
+      "status": "pendente",
+      "obs": "Aguardando o desenvolvedor antigo"
+    },
+    {
+      "plataforma": "Domínio e DNS",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "WhatsApp Business",
+      "status": "ok",
+      "obs": "Número comercial: recepção"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Onboarding",
+      "subtitulo": "Alinhamento, acessos e grupo do projeto",
+      "itens": [
+        {
+          "tipo": "reuniao",
+          "titulo": "Reunião de alinhamento (kickoff)",
+          "status": "concluido",
+          "responsavel": "Agência",
+          "descricao": "Entender o negócio, a oferta principal, o cliente ideal e as metas do período.",
+          "itens": [
+            "Qual problema o cliente resolve e para quem",
+            "Ticket médio e margem",
+            "Meta de vendas / leads por mês",
+            "Objeções mais comuns no comercial"
+          ],
+          "id": "i001",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "meeting|handshake",
+          "icone": "imagens/icones/i001.png",
+          "icone_fonte": "streamline-color:group-meeting-call",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Grupo do projeto no WhatsApp",
+          "status": "concluido",
+          "responsavel": "Agência",
+          "id": "i002",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "whatsapp|group",
+          "icone": "imagens/icones/i002.png",
+          "icone_fonte": "streamline-color:whatsapp",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        },
+        {
+          "tipo": "link",
+          "titulo": "Delegar acessos administrativos à agência",
+          "status": "aguardando",
+          "responsavel": "Cliente",
+          "descricao": "Passo a passo para o cliente liberar os acessos sem compartilhar senhas.",
+          "link": [
+            "https://viskoo.com.br/facebook-e-meta-ads-delegando-funcao-administrativa/",
+            "https://viskoo.com.br/delegando-funcao-administrativa-do-google-ads-para-a-viskoo/",
+            "https://viskoo.com.br/linkedin-delegando-funcao-administrativa/"
+          ],
+          "id": "i003",
+          "atualizado_em": "2026-11-27",
+          "prazo": "2026-11-30",
+          "icone_busca": "key|lock",
+          "icone": "imagens/icones/i003.png",
+          "icone_fonte": "fluent-color:person-key-20",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Pixel + Google Analytics instalados",
+          "status": "concluido",
+          "responsavel": "Agência",
+          "id": "i004",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "google analytics|analytics",
+          "icone": "imagens/icones/i004.png",
+          "icone_fonte": "logos:google-analytics",
+          "icone_credito": "SVG Logos (CC0-1.0)"
+        }
+      ],
+      "id": "s01",
+      "icone_busca": "rocket|handshake",
+      "icone": "imagens/icones/s01.png",
+      "icone_fonte": "streamline-color:fireworks-rocket",
+      "icone_credito": "Streamline color (CC-BY-4.0)"
+    },
+    {
+      "titulo": "Fase 1 · Narrativa, Big Idea e Oferta",
+      "itens": [
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 1 · O filtro de entrada",
+          "status": "validar",
+          "blocos": [
+            {
+              "rotulo": "Para quem é",
+              "texto": "Para quem perdeu dentes e quer voltar a sorrir e mastigar com segurança, e entende que implante é saúde, não estética de promoção."
+            },
+            {
+              "rotulo": "Posicionamento",
+              "texto": "Falamos com adultos de 40+ que já tiveram uma experiência ruim com prótese móvel ou orçamento “barato” que virou retrabalho."
+            },
+            {
+              "rotulo": "Repulsão",
+              "texto": "Se você procura o implante mais barato da cidade, a Sorriso Vivo não é para você."
+            }
+          ],
+          "id": "i005",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "filter|funnel",
+          "icone": "imagens/icones/i005.png",
+          "icone_fonte": "flat-color-icons:filled-filter",
+          "icone_credito": "Flat Color Icons (MIT)"
+        },
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 2 · A ineficiência do “jeito velho”",
+          "status": "validar",
+          "blocos": [
+            {
+              "rotulo": "O problema",
+              "texto": "A dentadura que solta ao falar, machuca a gengiva e obriga a escolher o que comer."
+            },
+            {
+              "rotulo": "Inimigo comum",
+              "texto": "Clínicas de “implante em 12x sem consulta” que vendem parafuso, não planejamento."
+            },
+            {
+              "rotulo": "Tensão",
+              "texto": "Cada ano sem o dente, o osso diminui e o tratamento fica mais caro e complexo."
+            }
+          ],
+          "id": "i006",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "warning|broken",
+          "icone": "imagens/icones/i006.png",
+          "icone_fonte": "fluent-color:warning-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 3 · O mecanismo único",
+          "status": "apresentar",
+          "blocos": [
+            {
+              "rotulo": "Nova oportunidade",
+              "texto": "Planejamento digital 3D: você vê o resultado antes da cirurgia."
+            },
+            {
+              "rotulo": "Lógica",
+              "texto": "Tomografia na própria clínica + guia cirúrgico = cirurgia mais rápida e previsível."
+            },
+            {
+              "rotulo": "Prova de valor",
+              "texto": "Mais de 1.200 implantes realizados, com acompanhamento de 5 anos."
+            }
+          ],
+          "id": "i007",
+          "atualizado_em": "2026-11-27",
+          "notas": "Cliente quer citar o tomógrafo próprio como diferencial. Confirmar na reunião.",
+          "icone_busca": "gear|settings",
+          "icone": "imagens/icones/i007.png",
+          "icone_fonte": "fluent-emoji-flat:gear",
+          "icone_credito": "Fluent Emoji Flat (MIT)"
+        },
+        {
+          "tipo": "narrativa",
+          "titulo": "Narrativa 4 · A oferta irresistível",
+          "status": "a_fazer",
+          "blocos": [
+            {
+              "rotulo": "Entrega de valor",
+              "texto": "Tudo o que está incluso (produto, serviço, garantia, pós-venda)."
+            },
+            {
+              "rotulo": "Inevitabilidade",
+              "texto": "Por que recusar é irracional: o investimento se paga."
+            },
+            {
+              "rotulo": "Chamada",
+              "texto": "CTA seletivo: não aceitamos todos, aplique para uma análise."
+            }
+          ],
+          "id": "i008",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "gift|trophy",
+          "icone": "imagens/icones/i008.png",
+          "icone_fonte": "fluent-color:gift-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Ajustar o feed com a narrativa e arquivar posts",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "itens": [
+            "Bio com promessa clara + link",
+            "Destaques: prova social, como funciona, oferta",
+            "Posts fixados alinhados à narrativa"
+          ],
+          "id": "i009",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "instagram|smartphone",
+          "icone": "imagens/icones/i009.png",
+          "icone_fonte": "streamline-color:instagram",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        }
+      ],
+      "id": "s02",
+      "icone_busca": "light bulb|idea",
+      "icone": "imagens/icones/s02.png",
+      "icone_fonte": "fluent-color:lightbulb-16",
+      "icone_credito": "Fluent UI System Color Icons (MIT)"
+    },
+    {
+      "titulo": "Fase 2 · Aquisição ativa",
+      "itens": [
+        {
+          "tipo": "roteiro",
+          "titulo": "Roteiro de anúncio · “A dentadura que solta”",
+          "status": "validar",
+          "cenas": [
+            {
+              "tempo": "0–3s",
+              "etapa": "Hook",
+              "texto": "Você ainda evita sorrir em foto por causa da dentadura?"
+            },
+            {
+              "tempo": "3–12s",
+              "etapa": "Transformação",
+              "texto": "Com o planejamento digital da Sorriso Vivo, você vê seu novo sorriso antes da cirurgia e volta a comer de tudo, com dentes fixos."
+            },
+            {
+              "tempo": "12–15s",
+              "etapa": "CTA",
+              "texto": "Clique no botão e agende sua avaliação pelo WhatsApp."
+            }
+          ],
+          "direcao": "Dra. Marina no consultório, câmera na altura dos olhos. Corte para a tela do planejamento 3D girando.",
+          "id": "i010",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "clapperboard|video",
+          "icone": "imagens/icones/i010.png",
+          "icone_fonte": "flat-color-icons:clapperboard",
+          "icone_credito": "Flat Color Icons (MIT)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Landing page de oferta direta",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "itens": [
+            "Headline com a Big Idea",
+            "Blocos de objeção (organismo vivo)",
+            "Prova social",
+            "Botão para o WhatsApp com mensagem pronta"
+          ],
+          "id": "i011",
+          "atualizado_em": "2026-11-27",
+          "prazo": "2026-12-05",
+          "icone_busca": "website|browser",
+          "icone": "imagens/icones/i011.png",
+          "icone_fonte": "streamline-color:browser-website-1",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Grade de criativos do mês",
+          "status": "concluido",
+          "itens": [
+            "2 estáticos",
+            "2 carrosséis",
+            "2 reels",
+            "12 narrativas de feed",
+            "50 headlines (1 conteúdo por semana)"
+          ],
+          "id": "i012",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "calendar|palette",
+          "icone": "imagens/icones/i012.png",
+          "icone_fonte": "fluent-color:calendar-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Subir campanhas e acompanhar a fase de aprendizado",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "id": "i013",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "rocket|megaphone",
+          "icone": "imagens/icones/i013.png",
+          "icone_fonte": "streamline-color:fireworks-rocket",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        },
+        {
+          "id": "i019",
+          "tipo": "ajuste_site",
+          "titulo": "Landing page · ajustes da revisão",
+          "status": "a_fazer",
+          "url": "https://dev.exemplo.com/sorriso-vivo/",
+          "ajustes": [
+            {
+              "texto": "Trocar a foto do banner por paciente real (com autorização)",
+              "feito": true
+            },
+            {
+              "texto": "Subir os depoimentos para logo após o banner",
+              "feito": true
+            },
+            "Adicionar bloco de objeção: “Implante dói?”",
+            "Botão do WhatsApp com mensagem pronta: “Quero agendar minha avaliação”",
+            "Inserir selo CRO e endereço no rodapé"
+          ],
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "website|browser",
+          "icone": "imagens/icones/i019.png",
+          "icone_fonte": "streamline-color:browser-website-1",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        }
+      ],
+      "id": "s03",
+      "icone_busca": "target|megaphone",
+      "icone": "imagens/icones/s03.png",
+      "icone_fonte": "streamline-color:target",
+      "icone_credito": "Streamline color (CC-BY-4.0)"
+    },
+    {
+      "titulo": "Fase 3 · Comercial",
+      "itens": [
+        {
+          "tipo": "tarefa",
+          "titulo": "Script do SDR (filtro de leads no WhatsApp)",
+          "status": "a_fazer",
+          "itens": [
+            "Perguntas de qualificação",
+            "Mensagens segmentadas por interesse",
+            "Encaminhamento para o closer"
+          ],
+          "id": "i014",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "chat|filter",
+          "icone": "imagens/icones/i014.png",
+          "icone_fonte": "fluent-color:chat-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Roteiro de call de fechamento (closer)",
+          "status": "a_fazer",
+          "id": "i015",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "phone call|handshake",
+          "icone": "imagens/icones/i015.png",
+          "icone_fonte": "streamline-color:business-handshake",
+          "icone_credito": "Streamline color (CC-BY-4.0)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Sistema de follow-up",
+          "status": "a_fazer",
+          "descricao": "Cadência de retorno para quem não fechou na primeira conversa.",
+          "id": "i016",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "alarm clock|reminder",
+          "icone": "imagens/icones/i016.png",
+          "icone_fonte": "fluent-color:clock-alarm-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "id": "i020",
+          "tipo": "tarefa",
+          "titulo": "Recepção treinada nas 5 objeções",
+          "status": "apresentar",
+          "responsavel": "Cliente",
+          "prazo": "2026-12-03",
+          "itens": [
+            "Preço / formas de pagamento",
+            "Dor e tempo de recuperação",
+            "Quantas consultas são necessárias"
+          ],
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "customer service|headset",
+          "icone": "imagens/icones/i020.png",
+          "icone_fonte": "fluent-color:headset-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)",
+          "descricao": "As mais comuns no WhatsApp e no telefone"
+        }
+      ],
+      "id": "s04",
+      "icone_busca": "handshake|deal",
+      "icone": "imagens/icones/s04.png",
+      "icone_fonte": "streamline-color:business-handshake",
+      "icone_credito": "Streamline color (CC-BY-4.0)"
+    },
+    {
+      "titulo": "Métricas e otimização",
+      "itens": [
+        {
+          "tipo": "metricas",
+          "titulo": "Dashboard de métricas",
+          "status": "informacao",
+          "descricao": "Últimos 7 dias · 17 a 23/11",
+          "kpis": [
+            {
+              "rotulo": "Alcance",
+              "valor": "48.300",
+              "variacao": "+18% vs. semana anterior"
+            },
+            {
+              "rotulo": "Cliques no link",
+              "valor": "1.912",
+              "variacao": "+9%"
+            },
+            {
+              "rotulo": "Conversas no WhatsApp",
+              "valor": "143",
+              "variacao": "+22%"
+            },
+            {
+              "rotulo": "Custo por conversa",
+              "valor": "R$ 9,80",
+              "variacao": "-12%"
+            }
+          ],
+          "id": "i017",
+          "atualizado_em": "2026-11-27",
+          "link": "https://dashboard.exemplo.com/sorriso-vivo",
+          "icone_busca": "chart|bar chart",
+          "icone": "imagens/icones/i017.png",
+          "icone_fonte": "fluent-color:chart-multiple-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Feedback semanal do comercial",
+          "status": "a_fazer",
+          "responsavel": "Cliente",
+          "id": "i018",
+          "atualizado_em": "2026-11-27",
+          "icone_busca": "feedback|chat",
+          "icone": "imagens/icones/i018.png",
+          "icone_fonte": "fluent-color:person-feedback-16",
+          "icone_credito": "Fluent UI System Color Icons (MIT)",
+          "descricao": "Quantidade e qualidade dos leads"
+        }
+      ],
+      "id": "s05",
+      "icone_busca": "chart|bar chart",
+      "icone": "imagens/icones/s05.png",
+      "icone_fonte": "fluent-color:chart-multiple-16",
+      "icone_credito": "Fluent UI System Color Icons (MIT)"
+    }
+  ],
+  "historico": [
+    {
+      "data": "2026-11-27",
+      "acao": "Backlog criado a partir do modelo 'marketing'"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i001 'Reunião de alinhamento (kickoff)': A fazer → Concluído; i002 'Criar o grupo do projeto no WhatsApp com os envolvidos': A fazer → Concluído; i004 'Instalar pixel e código de monitoramento (Meta + Google Analytics)': A fazer → Concluído"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i005 'Narrativa 1 · O filtro de entrada': A fazer → Feito: validar; i006 'Narrativa 2 · A ineficiência do “jeito velho”': A fazer → Feito: validar"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i007 'Narrativa 3 · O mecanismo único': A fazer → Apresentar"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i003 'Delegar acessos administrativos à agência': Aguardando → Aguardando"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i010 'Roteiro de anúncio · vídeo 15s #1': A fazer → Feito: validar"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Acesso Meta Business (Facebook/Instagram): ok"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Acesso Google Ads: ok"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Acesso Google Analytics / Tag Manager: ok"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Acesso Site / CMS: pendente"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Acesso WhatsApp Business: ok"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Escopo: Narrativa e Big Idea da marca → Feito: validar"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Escopo: Estruturação da oferta → Apresentar"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Escopo: Otimização do perfil (vitrine) → Concluído"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Escopo: Dashboard de métricas e feedback semanal → Concluído"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i005 editado: blocos"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i006 editado: blocos"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i007 editado: blocos, notas"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i010 editado: cenas, direcao, titulo"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i017 'Dashboard de métricas': Informação → Concluído"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i017 editado: descricao, link, kpis"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Novo item i019 em 'Fase 2 · Aquisição ativa': Landing page · ajustes da revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i011 'Landing page de oferta direta': A fazer → A fazer"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i011 editado: prazo"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i003 editado: prazo"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i012 'Grade de criativos do mês': A fazer → Concluído"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Novo item i020 em 'Fase 3 · Comercial': Treinar a recepção para responder as 5 objeções mais comuns"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "i017 'Dashboard de métricas': Concluído → Informação"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Logo do cliente definida (imagens/logo-cliente.png, fundo FFFFFF)"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Ícones atualizados: 25"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Ícones atualizados: 1"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Ícones atualizados: 1"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Ícones atualizados: 2"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i020 editado: titulo, descricao"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i018 editado: titulo, descricao"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i004 editado: titulo"
+    },
+    {
+      "data": "2026-11-27",
+      "acao": "Item i002 editado: titulo"
+    }
+  ],
+  "atualizado_em": "2026-11-27"
+}

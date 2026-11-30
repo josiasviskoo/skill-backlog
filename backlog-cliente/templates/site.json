@@ -1,0 +1,237 @@
+{
+  "agencia": {
+    "nome": "VISKOO"
+  },
+  "cliente": {
+    "tipo": "site",
+    "cor": "3D8BFF"
+  },
+  "metodologia": [
+    "organismo_vivo"
+  ],
+  "escopo": [
+    {
+      "entrega": "Mapa do site e arquitetura das páginas",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Layout e identidade visual das páginas",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Páginas de serviço com chamadas de conversão",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Isca digital (e-book) + formulário de captura",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "SEO: palavras-chave, metadados e Open Graph",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Performance e relatório de otimização",
+      "status": "a_fazer"
+    },
+    {
+      "entrega": "Integração com automação (e-mail / CRM)",
+      "status": "a_fazer"
+    }
+  ],
+  "acessos": [
+    {
+      "plataforma": "CMS (WordPress / outro)",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Hospedagem",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Domínio (registro.br)",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "DNS / Cloudflare",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Google Search Console",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Google Analytics",
+      "status": "pendente"
+    },
+    {
+      "plataforma": "Automação de e-mail / CRM",
+      "status": "pendente"
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Acessos e infraestrutura",
+      "itens": [
+        {
+          "tipo": "tarefa",
+          "titulo": "Backup completo do site atual",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "icone_busca": "cloud backup|database"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Ambiente de desenvolvimento",
+          "status": "a_fazer",
+          "responsavel": "Agência",
+          "descricao": "Construir e validar as páginas em ambiente de desenvolvimento antes de publicar.",
+          "icone_busca": "code|developer",
+          "notas": "Ambiente de desenvolvimento / link provisório"
+        },
+        {
+          "tipo": "informacao",
+          "titulo": "Ferramentas conectadas ao site",
+          "status": "informacao",
+          "itens": [
+            "Formulários e para onde vão os leads",
+            "Automação de e-mail",
+            "Pixel e Analytics"
+          ],
+          "icone_busca": "plug|puzzle"
+        }
+      ],
+      "icone_busca": "server|key"
+    },
+    {
+      "titulo": "Arquitetura e design",
+      "itens": [
+        {
+          "tipo": "lista",
+          "titulo": "Mapa do site",
+          "status": "a_fazer",
+          "itens": [
+            "Home",
+            "Serviços (uma página por serviço)",
+            "Sobre / cases",
+            "Blog",
+            "Contato"
+          ],
+          "icone_busca": "sitemap|map"
+        },
+        {
+          "tipo": "link",
+          "titulo": "Referências de design aprovadas",
+          "status": "aguardando",
+          "responsavel": "Cliente",
+          "descricao": "Design sóbrio com pequenos elementos de cor seguindo a inspiração.",
+          "icone_busca": "palette|design"
+        },
+        {
+          "tipo": "informacao",
+          "titulo": "Estrutura das páginas de serviço",
+          "status": "informacao",
+          "itens": [
+            "Banner com promessa",
+            "Logos de clientes logo após o banner",
+            "Problema → solução → benefícios",
+            "Prova social",
+            "Chamada para diagnóstico / contato"
+          ],
+          "icone_busca": "layout|document",
+          "notas": "Estrutura de cada página de serviço"
+        }
+      ],
+      "icone_busca": "palette|design"
+    },
+    {
+      "titulo": "Páginas",
+      "subtitulo": "Um slide por página, com a lista de ajustes",
+      "itens": [
+        {
+          "tipo": "ajuste_site",
+          "titulo": "Home",
+          "status": "a_fazer",
+          "url": "",
+          "ajustes": [
+            "Banner com a proposta de valor",
+            "Subir os logos de clientes para logo após o banner",
+            "Alinhar textos dos cards, blocos e botões",
+            "Chamada final para contato"
+          ],
+          "icone_busca": "home|house"
+        }
+      ],
+      "icone_busca": "website|browser"
+    },
+    {
+      "titulo": "Conversão e conteúdo",
+      "itens": [
+        {
+          "tipo": "tarefa",
+          "titulo": "Isca digital: e-book",
+          "status": "a_fazer",
+          "itens": [
+            "Ao enviar o formulário, abrir o PDF na sequência",
+            "Texto de “spoiler” do conteúdo do e-book",
+            "Lead vai para a automação de nutrição"
+          ],
+          "icone_busca": "ebook|pdf",
+          "notas": "Isca digital: formulário (nome + e-mail) que libera o PDF"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Blog vira carrossel",
+          "status": "a_fazer",
+          "descricao": "CTA: mais detalhes no nosso blog.",
+          "icone_busca": "carousel|slideshow",
+          "notas": "Carrosséis para redes sociais a partir dos artigos do blog"
+        }
+      ],
+      "icone_busca": "magnet|funnel"
+    },
+    {
+      "titulo": "SEO e performance",
+      "itens": [
+        {
+          "tipo": "link",
+          "titulo": "Lista de palavras-chave",
+          "status": "a_fazer",
+          "icone_busca": "search|magnifying glass"
+        },
+        {
+          "tipo": "tarefa",
+          "titulo": "Metadados e Open Graph",
+          "status": "a_fazer",
+          "icone_busca": "share|tag",
+          "notas": "Metadados e elementos Open Graph (compartilhamento em redes)"
+        },
+        {
+          "tipo": "metricas",
+          "titulo": "Panorama de otimização",
+          "status": "informacao",
+          "kpis": [
+            {
+              "rotulo": "Performance (mobile)",
+              "valor": "—"
+            },
+            {
+              "rotulo": "SEO",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Posição média",
+              "valor": "—"
+            },
+            {
+              "rotulo": "Cliques orgânicos",
+              "valor": "—"
+            }
+          ],
+          "icone_busca": "speedometer|performance"
+        }
+      ],
+      "icone_busca": "search|rocket"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# decks originais de referência (contêm credenciais) — não versionar
+Backlogs/
+node_modules/
+*.tmp
+~$*.pptx
+.~lock.*#
